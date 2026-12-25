@@ -1,16 +1,16 @@
 {
-    "version": "0.7.11",
+    "version": "0.7.12",
     "description": "Video-first native desktop downloader built with Rust and GPUI",
     "homepage": "https://github.com/solen-app/solen",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/solen-app/solen/releases/download/v0.7.11/solen_0.7.11_x64.zip",
-            "hash": "0195b901a328f76976c1781c9cc1f42fc47b7936c659d47c5b7c2625a316ce6c"
+            "url": "https://github.com/solen-app/solen/releases/download/v0.7.12/solen_0.7.12_x64.zip",
+            "hash": "f76fc38db6e29e9f979c85163d114c2e764b79fa17368cb0a822c43628a455d0"
         },
         "arm64": {
-            "url": "https://github.com/solen-app/solen/releases/download/v0.7.11/solen_0.7.11_arm64.zip",
-            "hash": "2286a740c8823c2478c9a91bcafea64f0153f8aa5ec124e19fe57eaeb06650c0"
+            "url": "https://github.com/solen-app/solen/releases/download/v0.7.12/solen_0.7.12_arm64.zip",
+            "hash": "c4e19c4925051d950e36f1426fe4bd3052be7326960953ffc52246ecfe7b6af6"
         }
     },
     "bin": "solen.exe",
